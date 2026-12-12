@@ -43,25 +43,25 @@ const Validate = () => {
       setLoading(true);
 
       const startupIdea = `
-Startup Name: ${formData.startupName}
+          Startup Name: ${formData.startupName}
 
-Industry: ${formData.industry}
+          Industry: ${formData.industry}
 
-Problem:
-${formData.problem}
+          Problem:
+          ${formData.problem}
 
-Solution:
-${formData.solution}
+          Solution:
+          ${formData.solution}
 
-Target Audience:
-${formData.audience}
+          Target Audience:
+          ${formData.audience}
 
-Revenue Model:
-${formData.revenue}
+          Revenue Model:
+          ${formData.revenue}
 
-Estimated Budget:
-${formData.budget}
-`;
+          Estimated Budget:
+          ${formData.budget}
+          `;
 
       const res = await axios.post(
         "http://localhost:5000/api/analyzer/analyzeIdea",
